@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Все пользователи</title>
+</head>
+<body>
+    <h1>Зарегистрированные пользователи</h1>
+    {% if users %}
+        <ul>
+        {% for username, user in users.items() %}
+            <li><strong>{{ user.username }}</strong> - {{ user.email }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Пользователей нет</p>
+    {% endif %}
+    <br>
+    <a href="/">На главную</a>
+</body>
+</html>

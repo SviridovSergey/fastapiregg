@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Регистрация</title>
+</head>
+<body>
+    <h1>Регистрация нового пользователя</h1>
+    <form action="/register-form" method="post">
+        <div>
+            <label>Имя пользователя:</label>
+            <input type="text" name="username" required>
+        </div>
+        <div>
+            <label>Email:</label>
+            <input type="email" name="email">
+        </div>
+        <div>
+            <label>Пароль:</label>
+            <input type="password" name="password" required>
+        </div>
+        <div>
+            <label>Сообщение:</label>
+            <input type="text" name="message" required>
+        </div>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+    <br>
+    <a href="/">На главную</a>
+</body>
+</html>
